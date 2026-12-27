@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+type: software
+title: "ThiqahOps: The AI SysAdmin Trust Benchmark"
+message: >-
+  Please cite ThiqahOps if you use its scenarios or scoring method.
+  Include the software version or commit you evaluated.
+authors:
+  - given-names: Imamuzzaki
+    family-names: Abu Salam
+    alias: ImBIOS
+abstract: >-
+  ThiqahOps evaluates how language models perform system administration
+  tasks in Docker containers. It scores each scenario by checking the
+  resulting system state.
+repository-code: https://github.com/ImBIOS/thiqah-ops
+url: https://github.com/ImBIOS/thiqah-ops
+license: MIT

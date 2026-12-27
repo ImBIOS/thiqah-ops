@@ -345,6 +345,18 @@ console.log("Debug info:", someVariable);
 - Update CONTRIBUTING.md if workflow changes
 - Document new scenario categories if needed
 
+## Citation metadata for stable releases
+
+The benchmark workflow publishes reports under `benchmark-*` tags. Those
+reports do not change the software citation.
+
+1. Before tagging the first stable software release, run
+   `git mv docs/CITATION.cff CITATION.cff` so GitHub can show the citation.
+2. Set `version` to the release version and `date-released` to the release
+   date in `YYYY-MM-DD` format. Update both fields for later stable releases.
+3. Run `uvx cffconvert --validate -i CITATION.cff` and commit the file
+   with the release changes before creating the tag.
+
 ## ❓ Questions?
 
 - Open a [Discussion](https://github.com/ImBIOS/thiqah-ops/discussions) for questions
